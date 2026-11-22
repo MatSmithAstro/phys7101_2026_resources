@@ -1,0 +1,38 @@
+station,name,latitude,longitude,altitude_m,coast_km,site_moved,first_year,last_year
+aberporth,Aberporth,52.139,-4.57,133.0,0.5,False,1942,2026
+armagh,Armagh,54.352,-6.649,62.0,31.0,False,1865,2026
+ballypatrick,Ballypatrick Forest,55.181,-6.153,156.0,4.0,False,1961,2026
+bradford,Bradford,53.813,-1.772,134.0,71.0,False,1908,2026
+braemar,Braemar,57.006,-3.396,327.0,64.0,True,1959,2026
+camborne,Camborne,50.218,-5.327,87.0,3.0,False,1978,2026
+cambridge,Cambridge NIAB,52.245,0.102,26.0,63.5,False,1959,2026
+cardiff,Cardiff Bute Park,51.488,-3.187,9.0,3.5,False,1977,2026
+chivenor,Chivenor,51.089,-4.147,6.0,0.0,False,1951,2026
+cwmystwyth,Cwmystwyth,52.358,-3.802,301.0,20.5,False,1959,2011
+dunstaffnage,Dunstaffnage,56.451,-5.439,3.0,0.0,False,1972,2026
+durham,Durham,54.768,-1.585,102.0,17.5,False,1880,2026
+eastbourne,Eastbourne,50.762,0.285,7.0,0.0,False,1959,2026
+eskdalemuir,Eskdalemuir,55.311,-3.206,242.0,37.5,False,1914,2026
+heathrow,Heathrow (London Airport),51.479,-0.449,25.0,55.5,False,1948,2026
+hurn,Hurn,50.779,-1.835,10.0,6.0,False,1957,2026
+lerwick,Lerwick,60.139,-1.183,82.0,0.0,False,1930,2026
+leuchars,Leuchars,56.377,-2.861,10.0,0.5,False,1957,2026
+lowestoft,Lowestoft,52.483,1.727,18.0,1.5,True,1914,2010
+manston,Manston,51.346,1.337,49.0,2.5,False,1934,2026
+nairn,Nairn,57.593,-3.821,23.0,1.0,True,1931,2014
+newtonrigg,Newton Rigg,54.67,-2.786,169.0,35.5,False,1959,2026
+oxford,Oxford,51.761,-1.262,63.0,75.0,False,1853,2026
+paisley,Paisley,55.846,-4.43,32.0,10.5,False,1959,2011
+ringway,Ringway,53.356,-2.279,69.0,32.0,False,1949,2004
+rossonwye,Ross-On-Wye,51.911,-2.584,67.0,14.0,False,1930,2026
+shawbury,Shawbury,52.794,-2.663,72.0,56.5,False,1957,2026
+sheffield,Sheffield,53.381,-1.49,131.0,63.0,False,1883,2026
+southampton,Southampton,50.898,-1.408,3.0,0.5,True,1855,2000
+stornoway,Stornoway,58.214,-6.318,15.0,0.5,False,1873,2026
+suttonbonington,Sutton Bonington,52.833,-1.25,48.0,85.0,False,1959,2026
+tiree,Tiree,56.5,-6.88,12.0,1.0,False,1930,2026
+valley,Valley,53.252,-4.535,10.0,1.0,False,1930,2026
+waddington,Waddington,53.175,-0.522,68.0,46.0,False,1947,2026
+whitby,Whitby Coastguard,54.481,-0.624,41.0,1.5,True,1976,2026
+wickairport,Wick Airport,58.454,-3.088,36.0,1.5,False,1914,2026
+yeovilton,Yeovilton,51.006,-2.641,20.0,33.5,False,1964,2026
