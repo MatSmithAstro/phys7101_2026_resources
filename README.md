@@ -32,9 +32,11 @@ This module introduces key techniques in numerical methods and data analysis use
 | Exercise 1 | Weeks 1–3 | 25% |
 | Exercise 2 | Weeks 4–6 | 25% |
 | Exercise 3 | Weeks 7–10 | 40% |
-| In-class assessment | Weeks 6–7 and 8–9 | 10% |
+| In-class assessment | Weeks 6–7 and Week 9 (the better of the two, provided you attend the second) | 10% |
 
 **In-class assessment 1** (Week 6 lab, Monday 9 November): [what to expect, how to prepare, and how it is marked](in_class_assessment/PHYS7101_in_class_assessment1_guide.pdf).
+
+**In-class assessment 2** (Week 9 lab, Monday 30 November), about your plan for Exercise 3: [what to expect, how to prepare, and how it is marked](in_class_assessment/PHYS7101_in_class_assessment2_guide.pdf).
 
 Deadlines and submission links are on Moodle. Exercises 1 and 2 are each submitted as an already-run, annotated Jupyter notebook and a short interpretive statement (max. 300 words). Exercise 3 is an annotated notebook and a 5-page report covering the problem, the methodology, the key results and what they mean. Every submission also needs the mandatory GenAI-usage declaration. See `workshops/week1/week1_setup.ipynb` for details.
 
