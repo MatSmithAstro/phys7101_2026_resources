@@ -154,6 +154,15 @@ Exercise 2 is due at 4pm on Thursday 26 November, so spend this lab on it if you
 | `week8_python_toolkit_worked.ipynb` | Worked solutions to the Week 8 Python toolkit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week8/week8_python_toolkit_worked.ipynb) |
 | `week8_learning.ipynb` | Learning from labelled data: classify stars, galaxies and quasars from SDSS colours with a tree, nearest neighbours and a forest; judge them honestly on the real sky, where quasars are rare (precision and recall, holding out regions); predict galaxy redshifts and see what happens beyond the training range. Optional: which features matter? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week8/week8_learning.ipynb) |
 
+## Week 9 workshop
+
+This lab is for Exercise 3, and for the second in-class assessment: a short conversation about your plan for Exercise 3 ([the guide](in_class_assessment/PHYS7101_in_class_assessment2_guide.pdf)). Have your starter notebook open, with its "Your plan" cell filled in. While you wait, or once you've been seen, work on Exercise 3; the optional toolkit below collects pieces you may need.
+
+| Notebook | Content | |
+| --- | --- | --- |
+| `week9_python_toolkit.ipynb` | Optional (25 min), pieces for Exercise 3 shown on simulated data: least squares with uncertainties and derived quantities; a parameter for extra scatter; an unbinned likelihood for an exponential above a threshold; cyclic features (hour, month); missing values; choosing between models with AIC, BIC and cross-validation (Lecture 12); then optional practice | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week9/week9_python_toolkit.ipynb) |
+| `week9_python_toolkit_worked.ipynb` | Worked solutions to the Week 9 Python toolkit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week9/week9_python_toolkit_worked.ipynb) |
+
 ## Coursework
 
 | Exercise | Brief and starting notebook | |
