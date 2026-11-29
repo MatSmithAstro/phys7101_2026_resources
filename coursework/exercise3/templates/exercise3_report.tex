@@ -1,0 +1,163 @@
+\documentclass[11pt]{article}   			% DO NOT EDIT
+\usepackage{geometry}                		% DO NOT EDIT
+\geometry{a4paper, margin=1in}		% DO NOT EDIT
+\renewcommand{\familydefault}{\sfdefault} % DO NOT EDIT
+\usepackage{helvet}					% DO NOT EDIT
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%  PHYS7101 Exercise 3 report template, adapted from the Lancaster University
+%  Physics Department report template.
+%
+%  On Overleaf: New Project -> Upload Project, and upload this file,
+%  exercise3_report.bib, LU_Physics_logo.jpg and your figures. Then Recompile.
+%  On your own computer: pdflatex, bibtex, pdflatex, pdflatex (or latexmk -pdf).
+%
+%  You do not have to use this template. Whatever you use, keep 11 pt text, A4
+%  paper and 2.54 cm margins. Single or double column are both fine: for double
+%  column, change [11pt] to [11pt,twocolumn] on the first line.
+%
+%  The grey italic text is guidance. Write your report around it, then turn all
+%  of it off at once by changing \guidancetrue to \guidancefalse below, and check
+%  that the main text (Introduction to Conclusions) is at most 5 pages.
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\usepackage{graphicx}				% For pdf, png or jpg figures
+\usepackage{amsmath,amssymb}			% For mathematics
+\usepackage{xcolor}					% For colours
+\usepackage{booktabs}				% For neat tables (\toprule, \midrule, \bottomrule)
+\usepackage[hidelinks]{hyperref}		% For web links and clickable cross-references
+\usepackage{natbib}					% For citations
+
+\newif\ifguidance
+\guidancetrue        % <-- change to \guidancefalse to hide all the guidance
+\newcommand{\guide}[1]{\ifguidance{\color{gray}\itshape #1\par}\fi}
+
+% Your own shortcuts go here, for example a unit you type often:
+\newcommand{\degC}{\ensuremath{^\circ}C}
+
+\pagenumbering{roman}% Do not edit this line.
+\begin{document}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%   Title page: title, your name, project, date, abstract
+%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{titlepage}
+\begin{center}
+{\huge \bfseries
+	A title that says what you found
+	}\\[4ex]
+
+{\LARGE
+	Your name
+	}\\[4ex]
+
+PHYS7101 Numerical Methods and Data Analysis: Exercise 3\\[1ex]
+Project A: the thermal inertia of the UK % <-- or: Project B: earthquakes and explosions
+\\[2ex]
+
+\today\\[8ex]
+\includegraphics[width=7cm]{LU_Physics_logo.jpg}
+\\[8ex]
+\end{center}
+
+\begin{center}
+\section*{Abstract}
+\end{center}
+
+\guide{One paragraph of about 150--200 words, self-contained (no references, and no symbols or abbreviations it does not define): the question; what you did (the physical model fitted by MCMC, the data-driven method and how you tested it); the main results, with uncertainties and units; and what they mean physically. The title page, including the abstract, does not count towards the 5 pages.}
+
+\end{titlepage}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%   Main text: at most 5 pages, from the Introduction to the Conclusions
+%%%%%%%%%%%%%%%%%%%%%%%%
+\newpage\pagenumbering{arabic} % Do not edit this line.
+
+\guide{\textbf{The 5-page limit} covers the main text, from the Introduction to the Conclusions, including figures and tables. It does not include the title page (with the abstract) or the references. You may add appendices after the references, but they are not marked: anything that matters goes in the 5 pages. Your notebook must reproduce every figure and number in the report. You do not have to use this template; single or double column are both fine, with 11 pt text and 2.54 cm margins.}
+
+\guide{A typical split: introduction and data \textonehalf\ page; methods 1 page; results 2 pages with three or four figures; comparison 1 page; conclusions \textonequarter\ page. Write for a fellow physics student who has not taken this module. The headings should be informative (for example ``Coastal stations lag inland ones'' rather than ``Results'').}
+
+\section{Introduction}
+\label{sec:intro}
+
+\guide{The question, and why it matters physically. The physics behind your model in a few sentences, with references. End with what this report does.}
+
+\section{Data}
+\label{sec:data}
+
+\guide{Where the data come from, cited \citep[for example][]{MetOffice} or \citep{USGS}; what was measured, over what period and region, and how much there is. Any selection you made, and why: which stations or years, the completeness magnitude, removed or missing values.}
+
+\section{Methods}
+\label{sec:methods}
+
+\subsection{Physical model, likelihood and priors}
+
+\guide{The model as an equation, with every symbol defined and its units; the likelihood (what you assumed about the noise); the priors and why you chose them.}
+
+\begin{equation}
+	y = f(x;\,\theta) + \varepsilon, \qquad \varepsilon \sim \mathcal{N}(0, \sigma^2)
+	\label{eq:model}
+\end{equation}
+\guide{Replace Equation~\ref{eq:model} with your model. Refer to equations, figures and tables by their labels (\texttt{\textbackslash ref\{eq:model\}}), so the numbers update themselves.}
+
+\subsection{Sampler and convergence}
+
+\guide{The sampler \citep{emcee}, with the number of walkers and steps and the burn-in; the convergence checks \citep{arviz}: $\hat R$ and the effective sample size for every parameter, in a sentence or a small table such as Table~\ref{tab:mcmc}. If you tested the sampler on simulated data, say so and what it recovered.}
+
+\subsection{Data-driven method and validation}
+
+\guide{The method and its settings, and how you chose them (for example by cross-validation) \citep{sklearn}; the features; how you split the data for testing, and why that split matches your question; and the simple baseline you compare with.}
+
+\section{Results}
+\label{sec:results}
+
+\guide{Your main results, with credible intervals and units, in the order of your argument. Each figure should answer one question: refer to it in the text and say what it shows. Captions say what is plotted and what to notice; axes have labels and units; show uncertainties. Save figures from the notebook with \texttt{plt.savefig("figure1.pdf", bbox\_inches="tight")}.}
+
+\begin{figure}[t]
+   \centering
+   \includegraphics[width=\columnwidth]{examplefig.pdf} % \columnwidth also works in double column
+   \caption{An example figure. Say what is plotted, then what the reader should notice.}
+   \label{fig:example}
+\end{figure}
+
+\begin{table}[t]
+   \centering
+   \caption{An example table: posterior medians with 68\% credible intervals, and the convergence checks ($\hat R$, and ESS, the effective sample size).}
+   \label{tab:mcmc}
+   \small\setlength{\tabcolsep}{4pt}
+   \begin{tabular}{lcccc}
+   \toprule
+   Parameter & Unit & Median (68\%) & $\hat R$ & ESS \\
+   \midrule
+   $\theta_1$ & \ldots & \ldots & \ldots & \ldots \\
+   $\theta_2$ & \ldots & \ldots & \ldots & \ldots \\
+   \bottomrule
+   \end{tabular}
+\end{table}
+
+\section{Comparison and discussion}
+\label{sec:comparison}
+
+\guide{Where do the physical model and the data-driven method agree, where does each fail, and which would you trust, for what, and why? What does each tell you about the system, not only how well it predicts? What did you assume, and what would change your conclusions?}
+
+\section{Conclusions}
+\label{sec:conclusions}
+
+\guide{The answer to your question in a few sentences, with the key numbers and their uncertainties, and the most useful next step. Together, the abstract and the conclusions should tell the whole story.}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%   References: not counted in the 5 pages
+%%%%%%%%%%%%%%%%%%%%%%%%
+\guide{\textbf{References} do not count towards the 5 pages. Cite the data, the software you relied on, and any physics you quote. The entries for the data, emcee, ArviZ and scikit-learn are already in \texttt{exercise3\_report.bib}; add your own there, and cite them with \texttt{\textbackslash citep\{key\}} (in brackets) or \texttt{\textbackslash citet\{key\}} (as part of the sentence). Only the works you cite appear in the list.}
+
+\bibliographystyle{unsrtnat}
+\bibliography{exercise3_report}
+
+%%%%%%%%%%%%%%%%%%%%%%%%
+%   Appendices (optional): allowed, but not marked
+%%%%%%%%%%%%%%%%%%%%%%%%
+% \appendix
+% \section{A title for your appendix}
+% Material a reader might want, but that your argument does not depend on.
+
+\end{document}
