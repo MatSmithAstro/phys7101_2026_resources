@@ -57,6 +57,7 @@ If the Python in the labs feels like too much at once, this notebook practises t
 | Notebook | Content | |
 | --- | --- | --- |
 | `python_foundations.ipynb` | Nine short sections, about 25 small exercises with checks | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/python_foundations/python_foundations.ipynb) |
+| `python_foundations_worked.ipynb` | Worked solutions to the Python foundations | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/python_foundations/python_foundations_worked.ipynb) |
 
 ## Week 1 workshop
 
