@@ -22,3 +22,6 @@ drafts/
 
 # Lecturers' own versions with notes
 lectures/*_notes.pdf
+
+# Lecture code (Aneta's lecture builds): kept locally, not published
+lectures/code/
