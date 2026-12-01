@@ -164,6 +164,16 @@ This lab is for Exercise 3, and for the second in-class assessment: a short conv
 | `week9_python_toolkit.ipynb` | Optional (25 min), pieces for Exercise 3 shown on simulated data: least squares with uncertainties and derived quantities; a parameter for extra scatter; an unbinned likelihood for an exponential above a threshold; cyclic features (hour, month); missing values; choosing between models with AIC, BIC and cross-validation (Lecture 12); then optional practice | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week9/week9_python_toolkit.ipynb) |
 | `week9_python_toolkit_worked.ipynb` | Worked solutions to the Week 9 Python toolkit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week9/week9_python_toolkit_worked.ipynb) |
 
+## Week 10 workshop
+
+Neural networks in practice, then Exercise 3. The toolkit shows each tool on simulated data; the lab notebook (its core takes about 75 minutes) compares a network with a forest on the SDSS data from Week 8. This is the last lab before the Exercise 3 deadline: bring your questions.
+
+| Notebook | Content | |
+| --- | --- | --- |
+| `week10_python_toolkit.ipynb` | Start here (30 min): what a neural network is, in plain words, and how it differs from a forest; networks in scikit-learn; scaling the inputs; choosing the size by cross-validation; training and validation loss, and early stopping; random starts; baselines; then optional practice, and the same network in TensorFlow (Keras) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week10/week10_python_toolkit.ipynb) |
+| `week10_python_toolkit_worked.ipynb` | Worked solutions to the Week 10 Python toolkit | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week10/week10_python_toolkit_worked.ipynb) |
+| `week10_networks.ipynb` | A network against a forest on data you know: galaxy redshifts (baselines, scaling, size, early stopping, random starts), classifying the real sky (precision and recall, holding out regions), what a network does beyond its training data. Optional: is the difference between two methods real? | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MatSmithAstro/phys7101_2026_resources/blob/main/workshops/week10/week10_networks.ipynb) |
+
 ## Coursework
 
 | Exercise | Brief and starting notebook | |
